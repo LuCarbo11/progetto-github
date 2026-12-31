@@ -1,2 +1,4 @@
 Benvenuti nel mio progetto di GitHub!
 Questo repository contiene semplici file di esempio.
+
+Questa è la seconda versione del file.
